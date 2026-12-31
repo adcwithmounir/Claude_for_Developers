@@ -42,4 +42,13 @@ The lab counts tokens twice, and sends one request to Claude.
 
 These requests use your key, and you pay for them.
 
-Your answers will not be exactly the same as in the video.
+## The saved answers
+
+You don't have an API key? Read the result of the video in `video_answers.txt`: the numbers of tokens and the price, exactly as the lab prints them.
+
+- Java: [`video_answers.txt`](./java/video_answers.txt)
+- Python: [`video_answers.txt`](./python/video_answers.txt)
+
+This file is only for reading. The lab doesn't use it: this lab always sends its requests to Claude, and needs your key. So you don't have to delete the file.
+
+Your own answers will not be exactly the same as in the video.

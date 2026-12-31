@@ -100,7 +100,9 @@ Some labs keep the answers of Claude in a file, for example `answers.json`. For 
 - **Keep the file**, and the lab reads it: no request to the models, and nothing to pay.
 - **Delete the file**, and the lab sends the requests to Claude, with your key. Then it saves your own answers in a new file.
 
-The README of the part gives the names of the files. If it has no section "The saved answers", the lab always sends its requests, and needs your key.
+Other labs always send their requests, and need your key. They come with a file `video_answers.txt`: the result of the video, only for reading.
+
+The README of each part, section "The saved answers", says which case it is, and gives the names of the files.
 
 ## Questions
 

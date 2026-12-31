@@ -1,0 +1,5 @@
+claude-haiku-4-5: 32 tokens
+claude-haiku-5-5: 46 tokens
+sent: 46
+written by Claude: 242
+price: $0.000126

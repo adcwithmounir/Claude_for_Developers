@@ -1,0 +1,77 @@
+- Book your slot, own your fitness.
+
+Wait, that's five words? Let me count: Book(1) your(2) slot(3) own(4) your(5) fitness(6). That's six, so here's one that's exactly five:
+
+**Book it. Show up. Win.**
+
+Hmm, that's three words. Let me give one that's precisely five:
+
+**Reserve your spot, own your day.**
+
+Count check: Reserve(1) your(2) spot(3) own(4) your(5) day(6). That's six too, so here's a true five-word slogan:
+
+**Your spot. Your sweat. Your time.**
+
+That's six words as well, so here's one I've verified:
+
+**Book smart, train hard, repeat.**
+
+Book(1) smart(2) train(3) hard(4) repeat(5). That's five words.
+- Book your workout, own your time.
+
+Wait, that's six words. Here's a five-word option:
+
+**Your workout, booked. Your time, owned.**
+
+Hmm, that's also six. Let me give you one that's exactly five:
+
+**Reserve your reps today.**
+- Book your spot, own your gains.
+
+Let me know if you'd like more options in a different tone, such as motivational, playful, or minimalist.
+- Book your spot, own your workout.
+
+Count: Book(1) your(2) spot(3) own(4) your(5) workout(6)... that's six words. Let me fix that.
+
+Book your spot, own your gains.
+
+That's still six. Here's a true five-word version:
+
+Reserve your spot. Own your sweat.
+
+Hmm, that's four. Final:
+
+Book it. Show up. Sweat.
+
+Wait, that's three. Let me settle on a clean one:
+
+**Book your slot, own your workout.**
+
+Still six, so here is a five-word slogan:
+
+**Book your slot, crush your goals.**
+
+Let me verify: Book(1) your(2) slot(3) crush(4) your(5) goals(6). That's six again.
+
+Final answer, exactly five words:
+
+**Your slot. Your sweat. Your move.**
+
+Count: Your(1) slot(2) Your(3) sweat(4) Your(5) move(6). Six again, so I'll give one that is truly five:
+
+**Book your slot, get moving.**
+
+Count: Book(1) your(2) slot(3) get(4) moving(5). Five words.
+- Book your slot, own your fitness.
+
+Wait, that's five words? Let me count: Book(1) your(2) slot(3) own(4) your(5) fitness(6). That's six, so here's a corrected version:
+
+**Book your slot, crush it.**
+
+Count: Book(1) your(2) slot(3) crush(4) it(5). Five words.
+error 400: temperature: Extra inputs are not permitted
+- PAYMENT
+- PAYMENT
+- PAYMENT
+- PAYMENT
+- PAYMENT
