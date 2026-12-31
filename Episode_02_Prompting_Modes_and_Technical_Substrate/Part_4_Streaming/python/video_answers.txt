@@ -1,0 +1,34 @@
+Welcome to the gym!
+
+We are glad you joined us. This is the start of something good. Your health is our priority, and we want you to feel at home here.
+
+Take a tour when you arrive. Our staff can show you the equipment, the locker rooms, and the class schedule. Do not be shy about asking questions. Every trainer here was new once too.
+
+Start slow. Set small goals. Showing up matters more than how hard you train on day one. Progress comes from consistency, not perfection.
+
+Bring a water bottle and a towel. Wipe down equipment after use. Respect the space and the people around you.
+
+Our doors are open early and late. Check the app for class times and updates.
+
+Again, welcome. We look forward to seeing you on the floor.
+
+See you soon,
+The Team
+
+complete | first text: 1.6 s | end: 1.6 s
+
+Welcome to the gym! We are glad you are here.
+
+You have taken an important step. Every workout starts with showing up, and you did that today.
+
+Here is what you can expect. Our trainers are ready to help you with form, plans, and questions. The equipment is clean and checked often. The classes run all week, from early mornings to late evenings.
+
+Start slow if you need to. Progress comes from steady effort, not from one hard day. Listen to your body, drink water, and rest when you need it.
+
+Do not hesitate to ask for help. Everyone here was new once, and most people are happy to show you around.
+
+We are excited to see you grow stronger with us. Enjoy your first visit, and welcome to the team.
+
+streaming | first text: 0.4 s | end: 1.7 s
+stop reason: end_turn
+written: 221 tokens

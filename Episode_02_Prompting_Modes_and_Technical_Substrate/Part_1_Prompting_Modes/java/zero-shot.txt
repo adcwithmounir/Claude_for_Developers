@@ -1,0 +1,7 @@
+--- zero-shot, sent: 63 tokens
+**Booking Note**
+
+**Member:** Sara
+**Request:** Attend yoga class
+**Day and time:** Tuesday, 6:00 pm
+**Status:** Pending. Please check class availability and confirm with Sara.

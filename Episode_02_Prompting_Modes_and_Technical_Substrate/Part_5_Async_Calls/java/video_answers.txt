@@ -1,0 +1,13 @@
+- I don't have the exact Sunday hours on hand, so please check our website or call the front desk, and we'll be happy to help you with the details!
+- Thanks for letting us know! We'll check the yoga room for your towel and have it ready for you at the front desk.
+- Of course you can! Just have your friend check in with us at the front desk, and they're welcome to join you for the class.
+- Yes, we do! We offer beginner-friendly classes throughout the week, and our team would be happy to help you find the right one to get started.
+- I'm sorry to hear you can't make it tonight, so I've cancelled your class for you. We hope to see you again soon!
+one by one: 3.5 s
+
+- I don't have the exact hours in front of me, so please check our website or give the front desk a call to confirm Sunday opening times, and we'll be glad to help!
+- Thanks for letting us know! We'll check the yoga room for your towel and have it ready for you at the front desk.
+- Of course you can! Just have your friend bring a valid ID and sign in at the front desk before the class starts.
+- Yes, we do! We offer several beginner-friendly classes each week, and our staff would be happy to help you find the right one to start with.
+- I'm sorry to hear you can't make it tonight! I've cancelled your class for you, and we hope to see you again soon.
+together: 0.8 s

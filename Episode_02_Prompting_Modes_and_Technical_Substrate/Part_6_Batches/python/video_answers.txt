@@ -1,0 +1,9 @@
+batch: msgbatch_...
+status: ended
+succeeded: 5
+message-4: Yes, we do! We have several beginner-friendly classes each week, and I'd be happy to share the schedule with you or help you sign up.
+message-5: I'm sorry to hear you can't make it tonight! I've cancelled your class, and we hope to see you again soon.
+message-3: Of course you can! Just have your friend check in at the front desk with you, and they'll be welcome to join the boxing class.
+message-1: I don't have the exact Sunday hours in front of me, but I'd be happy to help: please check our website or give us a call, and our team will confirm the times for you!
+message-2: Thanks for letting us know! I'll check the yoga room right away and have your towel ready for you at the front desk.
+normal price: $0.000135 | batch price: $0.000067

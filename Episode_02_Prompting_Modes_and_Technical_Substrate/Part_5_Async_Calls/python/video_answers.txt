@@ -1,0 +1,13 @@
+- I don't have the exact Sunday hours in front of me, so please check our website or give the front desk a call to confirm, and we'll be happy to help!
+- Thanks for letting us know! I'll check the yoga room right away and have your towel ready for you at the front desk.
+- Hi there, great question! Yes, you're welcome to bring a friend to the boxing class, as long as they sign in at reception first and have their own gym pass or day pass.
+- Yes, we have beginner-friendly classes every week, and our staff would be happy to help you find the right one to get started!
+- I'm sorry to hear you can't make it tonight, and I've cancelled your class for you, so we hope to see you again soon!
+one by one: 3.2 s
+
+- Good question! We're open on Sundays from 8:00 AM to 6:00 PM, and we look forward to seeing you then!
+- Thanks for letting us know! I'll check the yoga room right away and have your towel held for you at the front desk.
+- Of course you can bring a friend to the boxing class! Just let us know at the front desk so we can get them checked in.
+- Yes, we have beginner-friendly classes every week, and our team would be happy to help you choose the right one to get started!
+- Sorry to hear you can't make it tonight! I've cancelled your class, and we hope to see you again soon.
+together: 1.2 s

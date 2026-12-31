@@ -1,0 +1,10 @@
+--- zero-shot, sent: 63 tokens
+**Booking Note**
+
+**Member:** Sara
+**Class requested:** Yoga
+**Day and time:** Tuesday, 6:00 pm
+**Request:** Booking a spot in the class
+**Status:** Pending. Please check availability and confirm with Sara.
+
+**Notes:** Member messaged to ask about attending. Reply to confirm the booking or offer an alternative time if the class is full.

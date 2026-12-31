@@ -1,0 +1,9 @@
+batch: msgbatch_...
+status: ended
+succeeded: 5
+message-1: Hi there, thanks for reaching out! On Sundays we open at [opening time] and close at [closing time].
+message-2: Thanks for letting us know! I'll check the yoga room right away and have your towel ready for you at the front desk.
+message-3: Hi there, and thanks for asking! Yes, you're welcome to bring a friend to the boxing class, just let us know beforehand so we can get them set up with a guest pass.
+message-4: Yes, we have beginner-friendly classes every week, and our instructors would be happy to help you get started, so just ask at the front desk for the schedule!
+message-5: I'm sorry to hear you can't make it tonight! I've cancelled your class for you, and we hope to see you again soon.
+normal price: $0.000214 | batch price: $0.000107

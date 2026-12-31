@@ -1,0 +1,7 @@
+ok | RECEPTION | What time does the yoga class start on Friday?
+ok | RECEPTION | I left my shoes in the yoga room.
+ok | COACH | My shoulder hurts after boxing. Can I train?
+ok | MANAGER | The coach was late again. I'm not happy.
+ok | MANAGER | I was ill in May. Can I have my money back?
+ok | MANAGER | Can we film a video in the gym on Sunday?
+haiku-multi-shot: 6 of 6, $0.000220

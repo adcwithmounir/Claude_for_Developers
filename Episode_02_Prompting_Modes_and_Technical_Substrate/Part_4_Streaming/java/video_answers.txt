@@ -1,0 +1,33 @@
+Welcome to the gym! We are glad you are here.
+
+You have taken a big step. Every workout starts with the decision to show up, and you already made it.
+
+Here is what to expect. Our trainers are on the floor every day to help you with equipment and form. Class schedules are posted at the front desk and in our app. Locker rooms are cleaned hourly, so feel free to use them anytime.
+
+Please wipe down equipment after use. Re-rack your weights. Ask a staff member if you need anything at all.
+
+Start at your own pace. Progress takes time, and small wins add up. Some days will feel great. Others will feel hard. Both count.
+
+We are proud to have you as part of this community. Stop by the front desk to pick up your welcome packet, and say hello to the team.
+
+Let's get to work.
+
+complete | first text: 2.4 s | end: 2.4 s
+
+Welcome to the gym!
+
+We are glad you are here. Joining is the first step, and you took it. Now let's build on it together.
+
+Our trainers are ready to help you. They can show you equipment, plan your workouts, and answer your questions. Don't hesitate to ask for help.
+
+Take time to explore. Try a new class. Walk through the weight room. Find the spots that feel right for you.
+
+Progress takes patience. Some days will feel easy. Others will feel hard. Both are part of the process. Show up, do your best, and keep going.
+
+Our door is open to you every day. We look forward to seeing your progress and cheering you on.
+
+Welcome to the team.
+
+streaming | first text: 0.3 s | end: 1.5 s
+stop reason: end_turn
+written: 210 tokens
