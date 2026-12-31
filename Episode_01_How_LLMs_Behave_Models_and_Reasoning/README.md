@@ -25,15 +25,15 @@ One folder per part, with a `java` folder and a `python` folder: each lab runs a
 
 FitSlot, an app to book classes in a gym. The same app is used in the whole course.
 
-## Your challenge
+## Challenge ideas
 
-FitSlot has three tasks. For each one, choose a model and an effort, and explain your choice with numbers: the price, the time and the quality.
+Here are three ideas to practise what you learned in this episode. Choose one, or do all three.
 
-1. Put each message from a customer in a category, thousands of messages every day.
-2. Write a polite reply to a customer who isn't happy.
-3. Build the timetable of the week, with many rules.
+1. **Put the messages of your customers in categories.** Write ten messages, ask Claude for the category of each one, and look for the cheapest model that makes no mistake.
+2. **Reply to a customer who isn't happy.** Send the same request five times, and write a test with what must always be true: for example, the reply says sorry, and it promises nothing about a refund.
+3. **Build the timetable of the week.** Start from the lab of part 6, add more classes and more rules, and compare a low effort and a high effort: the answer, the time and the tokens.
 
-Write your answers in the comments of the video.
+Tell us your results in the comments of the video.
 
 ## Run the labs
 
