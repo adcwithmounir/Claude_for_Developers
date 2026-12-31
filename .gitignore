@@ -22,3 +22,4 @@ Thumbs.db
 
 # Answers saved by a lab
 answers.json
+claude-*.txt

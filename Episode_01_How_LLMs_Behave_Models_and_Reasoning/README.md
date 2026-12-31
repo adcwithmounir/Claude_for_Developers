@@ -2,7 +2,7 @@
 
 [All the episodes](../README.md) · [Episode 2 →](../Episode_02_Prompting_Modes_and_Technical_Substrate)
 
-**Status:** 🚧 In progress. The code of parts 1 to 4 is here. The video, and parts 5 and 6, are coming soon.
+**Status:** 🚧 In progress. The code of parts 1 to 5 is here. The video, and part 6, are coming soon.
 
 Ask Claude the same question twice, and the answer can change. In this episode, we see why, and what it means for your code. After each idea, we do a lab, first in Java, and then in Python.
 
@@ -14,7 +14,7 @@ Ask Claude the same question twice, and the answer can change. In this episode, 
 | 2 | [**Context window**](./Part_2_Context_Window) | What Claude can hold; send the history; a request that is too long; read the stop reason | [`Context.java`](./Part_2_Context_Window/java/src/main/java/Context.java) | [`context.py`](./Part_2_Context_Window/python/context.py) | ✅ | 🔜 |
 | 3 | [**Sampling**](./Part_3_Sampling) | Why the same question can give different answers; guide Claude with the prompt | [`Sampling.java`](./Part_3_Sampling/java/src/main/java/Sampling.java) | [`sampling.py`](./Part_3_Sampling/python/sampling.py) | ✅ | 🔜 |
 | 4 | [**Testing**](./Part_4_Testing) | Test what must be true, not the exact words | [`Testing.java`](./Part_4_Testing/java/src/main/java/Testing.java) | [`testing.py`](./Part_4_Testing/python/testing.py) | ✅ | 🔜 |
-| 5 | [**The models**](./Part_5_The_Models) | Haiku, Sonnet, Opus and Fable on the same task: quality, speed, price | `Models.java` | `models.py` | 🔜 | 🔜 |
+| 5 | [**The models**](./Part_5_The_Models) | Haiku, Sonnet, Opus and Fable on the same task: quality, speed, price | [`Models.java`](./Part_5_The_Models/java/src/main/java/Models.java) | [`models.py`](./Part_5_The_Models/python/models.py) | ✅ | 🔜 |
 | 6 | [**Reasoning**](./Part_6_Reasoning) | How hard Claude thinks: adaptive thinking and effort, on an easy and a hard problem | `Reasoning.java` | `reasoning.py` | 🔜 | 🔜 |
 
 > ✅ Available · 🔜 Coming soon
