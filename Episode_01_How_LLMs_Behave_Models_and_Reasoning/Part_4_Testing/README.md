@@ -20,7 +20,7 @@
 
 ## Run it
 
-First, give your API key to the terminal: see the [main README](../../README.md#1-create-your-api-key).
+The answers of the video are already here, so you can run this lab **without an API key**: see [The saved answers](#the-saved-answers).
 
 **Java** (Java 25 and Maven)
 
@@ -39,8 +39,11 @@ pip install -r requirements.txt
 python testing.py
 ```
 
-The first run sends six requests to Claude. The next runs read `answers.json`, and send nothing. Delete this file if you want new answers.
+## The saved answers
 
-These requests use your key, and you pay for them.
+The file `answers.json`, in the `java` folder and in the `python` folder, holds the six answers that Claude gave in the video.
 
-Your answers will not be exactly the same as in the video.
+- **The file is there:** the lab reads it. It sends nothing to Claude, you don't need an API key, and you pay nothing. You get the same results as in the video.
+- **You want your own answers:** delete `answers.json`, give your API key to the terminal (see the [main README](../../README.md#1-create-your-api-key)), and run the lab again. It sends six requests to Claude, with your key, and you pay for them. Then it writes a new `answers.json`, and the next runs read it.
+
+Your own answers will not be exactly the same as in the video.

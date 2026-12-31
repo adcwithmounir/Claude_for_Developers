@@ -43,14 +43,14 @@ Open the folder of an episode to see its parts and its labs. The list can change
 | Tool | Maven | pip |
 | Library | `anthropic-java` | `anthropic` |
 
-And for both, an API key for Claude.
+And for both, an API key for Claude. No key yet? Some labs run without one: see [Saved answers](#4-saved-answers).
 
 ## 1. Create your API key
 
 1. Go to the [Claude Console](https://platform.claude.com/) and create an account.
 2. Create an API key, and copy it.
 
-> The labs send real requests, with **your** key, and you pay for them. The labs use small models when they can, to keep the price low. You can see what you spend in the Console.
+> The labs send real requests, with **your** key, and you pay for them (except when a lab reads [saved answers](#4-saved-answers)). The labs use small models when they can, to keep the price low. You can see what you spend in the Console.
 
 ## 2. Give the key to the labs
 
@@ -92,6 +92,15 @@ python tokens.py
 ```
 
 Your answers will not be the same as in the video: Claude can write a different text each time. The first episode explains why.
+
+## 4. Saved answers
+
+Some labs keep the answers of Claude in a file, for example `answers.json`. For these labs, the answers of the video are already in the repository.
+
+- **Keep the file**, and the lab reads it: no request to the models, and nothing to pay.
+- **Delete the file**, and the lab sends the requests to Claude, with your key. Then it saves your own answers in a new file.
+
+The README of the part gives the names of the files. If it has no section "The saved answers", the lab always sends its requests, and needs your key.
 
 ## Questions
 

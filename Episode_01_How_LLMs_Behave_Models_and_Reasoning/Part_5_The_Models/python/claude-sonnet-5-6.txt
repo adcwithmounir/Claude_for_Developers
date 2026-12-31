@@ -1,0 +1,3 @@
+claude-sonnet-5-6 | 1.4 s | 88 + 86 tokens | $0.001036
+100,000 messages: $104
+No, Sara can't get a refund, because she cancelled only 11 hours before class and the deadline was Tuesday at 6 am.

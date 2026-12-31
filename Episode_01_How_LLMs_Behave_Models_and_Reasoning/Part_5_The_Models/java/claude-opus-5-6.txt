@@ -1,0 +1,3 @@
+claude-opus-5-6 | 1.9 s | 88 + 44 tokens | $0.001232
+100,000 messages: $123
+No, she cancelled only 11 hours before the class, which is past the 12-hour refund deadline of 6 am Tuesday.

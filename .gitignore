@@ -19,7 +19,3 @@ venv/
 .DS_Store
 Thumbs.db
 *.log
-
-# Answers saved by a lab
-answers.json
-claude-*.txt

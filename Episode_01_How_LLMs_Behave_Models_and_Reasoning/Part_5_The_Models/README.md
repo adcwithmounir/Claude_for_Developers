@@ -19,7 +19,9 @@
 
 ## Run it
 
-First, give your API key to the terminal: see the [main README](../../README.md#1-create-your-api-key).
+The answers of the video are already here. Only the list of models, in step 1, needs an API key, and this request is free: see [The saved answers](#the-saved-answers).
+
+To give your API key to the terminal, see the [main README](../../README.md#1-create-your-api-key).
 
 **Java** (Java 25 and Maven)
 
@@ -38,8 +40,27 @@ pip install -r requirements.txt
 python models.py
 ```
 
-The lab asks for the list of models (free), and sends one request to each of the four models. Each result is kept in a text file, for example `claude-haiku-5-5.txt`: the next runs read these files, and don't ask the models again. Delete them if you want new answers.
+## The saved answers
 
-These requests use your key, and you pay for them.
+The `java` folder and the `python` folder hold the answers that the models gave in the video, one file per model: `claude-haiku-5-5.txt`, `claude-sonnet-5-6.txt`, `claude-opus-5-6.txt` and `claude-fable-5-2.txt`.
 
-Your answers will not be exactly the same as in the video.
+- **The files are there:** the lab reads them, and doesn't ask the models again. It only asks for the list of models: this request is free, but it needs your API key.
+- **You don't have an API key:** put the two lines of step 1 in comments, and the lab sends nothing to Claude.
+
+  In `Models.java`:
+
+  ```java
+  // client.models().list().data().forEach(model ->
+  //         System.out.println(model.id()));
+  ```
+
+  In `models.py`:
+
+  ```python
+  # for model in client.models.list().data:
+  #     print(model.id)
+  ```
+
+- **You want your own answers:** delete the four files, or only the file of one model, and run the lab again with your API key. It sends one request for each file that you deleted, and you pay for these requests. Then it writes the new files, and the next runs read them.
+
+Your own answers, times and prices will not be exactly the same as in the video.

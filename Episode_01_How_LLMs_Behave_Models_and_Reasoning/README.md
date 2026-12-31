@@ -38,3 +38,5 @@ Write your answers in the comments of the video.
 ## Run the labs
 
 Open the folder of a part: its README gives the commands. The API key is explained in the [main README](../README.md#1-create-your-api-key).
+
+Parts 4 and 5 come with the answers of the video, so you can run them without asking the models again. Delete the files of answers to get your own. Parts 1 to 3 always send their requests to Claude, and need your API key.
