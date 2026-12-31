@@ -1,0 +1,2 @@
+claude-haiku-5-5, effort high | 0.4 s | 6 tokens, 0 for thinking
+6 pm
