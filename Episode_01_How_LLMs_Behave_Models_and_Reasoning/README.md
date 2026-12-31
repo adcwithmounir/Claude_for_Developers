@@ -2,22 +2,24 @@
 
 [All the episodes](../README.md) · [Episode 2 →](../Episode_02_Prompting_Modes_and_Technical_Substrate)
 
-**Status:** 🚧 In progress. The video and the code are coming soon.
+**Status:** 🚧 In progress. The code of parts 1 to 4 is here. The video, and parts 5 and 6, are coming soon.
 
 Ask Claude the same question twice, and the answer can change. In this episode, we see why, and what it means for your code. After each idea, we do a lab, first in Java, and then in Python.
 
 ## Parts
 
-| # | Part | What you'll learn | Java lab | Python lab | Status |
-|:-:|---|---|---|---|:-:|
-| 1 | **Tokens** | What you pay for; the API key; count tokens and calculate the price of a call | `Tokens.java` | `tokens.py` | 🔜 |
-| 2 | **Context window** | What Claude can hold; send the history; a request that is too long; read the stop reason | `Context.java` | `context.py` | 🔜 |
-| 3 | **Sampling** | Why the same question can give different answers; guide Claude with the prompt | `Sampling.java` | `sampling.py` | 🔜 |
-| 4 | **Testing** | Test what must be true, not the exact words | `Testing.java` | `testing.py` | 🔜 |
-| 5 | **The models** | Haiku, Sonnet, Opus and Fable on the same task: quality, speed, price | `Models.java` | `models.py` | 🔜 |
-| 6 | **Reasoning** | How hard Claude thinks: adaptive thinking and effort, on an easy and a hard problem | `Reasoning.java` | `reasoning.py` | 🔜 |
+| # | Part | What you'll learn | Java lab | Python lab | Code | Video |
+|:-:|---|---|---|---|:-:|:-:|
+| 1 | [**Tokens**](./Part_1_Tokens) | What you pay for; the API key; count tokens and calculate the price of a call | [`Tokens.java`](./Part_1_Tokens/java/src/main/java/Tokens.java) | [`tokens.py`](./Part_1_Tokens/python/tokens.py) | ✅ | 🔜 |
+| 2 | [**Context window**](./Part_2_Context_Window) | What Claude can hold; send the history; a request that is too long; read the stop reason | [`Context.java`](./Part_2_Context_Window/java/src/main/java/Context.java) | [`context.py`](./Part_2_Context_Window/python/context.py) | ✅ | 🔜 |
+| 3 | [**Sampling**](./Part_3_Sampling) | Why the same question can give different answers; guide Claude with the prompt | [`Sampling.java`](./Part_3_Sampling/java/src/main/java/Sampling.java) | [`sampling.py`](./Part_3_Sampling/python/sampling.py) | ✅ | 🔜 |
+| 4 | [**Testing**](./Part_4_Testing) | Test what must be true, not the exact words | [`Testing.java`](./Part_4_Testing/java/src/main/java/Testing.java) | [`testing.py`](./Part_4_Testing/python/testing.py) | ✅ | 🔜 |
+| 5 | [**The models**](./Part_5_The_Models) | Haiku, Sonnet, Opus and Fable on the same task: quality, speed, price | `Models.java` | `models.py` | 🔜 | 🔜 |
+| 6 | [**Reasoning**](./Part_6_Reasoning) | How hard Claude thinks: adaptive thinking and effort, on an easy and a hard problem | `Reasoning.java` | `reasoning.py` | 🔜 | 🔜 |
 
-> ✅ Available · 🚧 In progress · 🔜 Coming soon
+> ✅ Available · 🔜 Coming soon
+
+One folder per part, with a `java` folder and a `python` folder: each lab runs alone. In the video, we write all the labs in the same project.
 
 ## The app of the labs
 
@@ -35,4 +37,4 @@ Write your answers in the comments of the video.
 
 ## Run the labs
 
-The API key and the commands are explained in the [main README](../README.md).
+Open the folder of a part: its README gives the commands. The API key is explained in the [main README](../README.md#1-create-your-api-key).

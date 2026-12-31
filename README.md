@@ -2,7 +2,7 @@
 
 Code of the hands-on video course **Claude for Developers**, by **ADC with Mounir**: build with the Claude API, in **Java** and in **Python**.
 
-- One folder per episode.
+- One folder per episode, and inside, one folder per part.
 - The code labs exist in both languages: choose yours.
 - The code is the same as in the videos, where every line is explained.
 
@@ -74,7 +74,7 @@ The variable exists only in this terminal: in a new terminal, write the command 
 
 ## 3. Run a lab
 
-An episode with code labs has a `java` folder and a `python` folder.
+Open the folder of an episode, then the folder of a part. A part with code labs has a `java` folder and a `python` folder, and its README gives the exact commands.
 
 **Java** (in the `java` folder; replace `Tokens` with the class of the lab)
 
