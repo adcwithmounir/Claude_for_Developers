@@ -1,0 +1,2 @@
+card-all: 12 pages, 500 input tokens
+A card of ten classes costs 80 euros.

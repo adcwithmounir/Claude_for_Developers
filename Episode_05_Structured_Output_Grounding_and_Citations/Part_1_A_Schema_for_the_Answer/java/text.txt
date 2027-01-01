@@ -1,0 +1,4 @@
+--- text
+[WRONG ACTION] {"name":"Sara","action":"book two places","sport":"yoga"}
+[WRONG ACTION] {"name":"Tom","action":"cancel boxing class tomorrow","sport":"boxing"}
+[WRONG ACTION] {"name":"","action":"Reschedule dance class from Thursday to Friday","sport":"Dance"}

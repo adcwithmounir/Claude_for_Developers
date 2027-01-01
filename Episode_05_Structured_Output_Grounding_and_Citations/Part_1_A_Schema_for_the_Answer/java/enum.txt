@@ -1,0 +1,4 @@
+--- enum
+[ok] {"name":"Sara","action":"BOOK","sport":"Yoga"}
+[ok] {"name":"Tom","action":"CANCEL","sport":"Boxing"}
+[ok] {"name":"Customer","action":"MOVE","sport":"Dance"}

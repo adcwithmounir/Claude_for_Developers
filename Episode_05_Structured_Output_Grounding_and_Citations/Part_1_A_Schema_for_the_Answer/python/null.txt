@@ -1,0 +1,4 @@
+--- null
+[ok] {"name": "Sara", "action": "BOOK", "sport": "yoga"}
+[ok] {"name": "Tom", "action": "CANCEL", "sport": "boxing"}
+[ok] {"name": null, "action": "MOVE", "sport": "dance"}

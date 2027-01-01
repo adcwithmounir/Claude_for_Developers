@@ -1,0 +1,2 @@
+card-search: 2 pages, 164 input tokens
+A card of ten classes costs 80 euros.

@@ -1,0 +1,1 @@
+error 400 Citations cannot be enabled when output format is set. Please disable citations on uploaded document blocks. (request_id: req_011Cic9uMyrbW3tCBhiof5xy, path: /v1/messages, type: invalid_request_error)
