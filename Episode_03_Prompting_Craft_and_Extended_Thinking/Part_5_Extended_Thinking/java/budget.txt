@@ -1,0 +1,1 @@
+error 400 "thinking.type.enabled" is not supported for this model. Use "thinking.type.adaptive" and "output_config.effort" to control thinking behavior. (request_id: req_011CibgsKWpdN5XT6Wi4fLHx, path: /v1/messages, type: invalid_request_error)

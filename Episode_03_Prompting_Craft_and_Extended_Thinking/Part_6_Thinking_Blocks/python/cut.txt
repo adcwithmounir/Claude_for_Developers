@@ -1,0 +1,1 @@
+error 400: messages.1.content.0: Invalid `signature` in `thinking` block

@@ -1,0 +1,3 @@
+--- price-on: 3 of 5 correct
+answers: 181 | 181 | **181** | 181 | **181**
+written: 3641 tokens, 3622 for thinking

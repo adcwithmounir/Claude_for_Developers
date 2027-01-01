@@ -1,0 +1,3 @@
+--- label-on: 4 of 5 correct
+answers: Payment | PAYMENT | PAYMENT | PAYMENT | PAYMENT
+written: 37 tokens, 0 for thinking

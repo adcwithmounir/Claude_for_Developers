@@ -1,0 +1,4 @@
+--- vague
+[NOT JSON] Here's the key information: - **Issue:** The customer was charged twice. - **Billing period:** May - **Request:** Refund or correction of the duplicat
+[NOT JSON] Key information: - **Request:** Reschedule a yoga class - **Current day:** Monday - **Requested day:** Friday - **Action needed:** Approve or process 
+[NOT JSON] - **Issue:** The shower on the first floor has no hot water (it's cold). - **Location:** First floor shower. - **Urgency:** Low. The sender says there

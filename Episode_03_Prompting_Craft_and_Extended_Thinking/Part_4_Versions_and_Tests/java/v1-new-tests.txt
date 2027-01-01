@@ -1,0 +1,8 @@
+--- v1-new-tests
+ok | BOOK, expected BOOK | One place for yoga on Monday, please.
+ok | CANCEL, expected CANCEL | I can't come to boxing tomorrow, sorry.
+ok | MOVE, expected MOVE | Can I do pilates on Friday instead of Thursday?
+ok | HUMAN, expected HUMAN | The coach was not friendly with me.
+FAILED | CANCEL, expected HUMAN | Cancel my dance class, and book yoga for my sister.
+FAILED | BOOK, expected HUMAN | Book the class with Tom for me.
+4 of 6: NOT READY

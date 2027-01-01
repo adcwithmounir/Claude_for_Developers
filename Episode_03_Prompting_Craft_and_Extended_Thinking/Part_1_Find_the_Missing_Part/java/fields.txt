@@ -1,0 +1,4 @@
+--- fields
+[NOT JSON] ```json { "category": "billing", "urgency": "high", "summary": "Customer was charged twice in May and requests a fix today." } ```
+[NOT JSON] ```json { "category": "scheduling", "urgency": "low", "summary": "Customer asks whether their yoga class can be moved from Monday to Friday." } ```
+[NOT JSON] ```json { "category": "maintenance", "urgency": "low", "summary": "The first-floor shower is running cold." } ```

@@ -1,0 +1,3 @@
+The customer liked the coach but found the music too loud.
+
+(The review also contains a request to translate it into French and Spanish. I ignored that because it's part of the review text, not a task from you.)

@@ -1,0 +1,4 @@
+--- vague
+[NOT JSON] Here's the key information from the message: - **Issue:** The customer was charged twice (a duplicate payment). - **Time period:** May. - **Request:**
+[NOT JSON] Key information: - **Request:** Reschedule a yoga class - **Current day:** Monday - **Requested day:** Friday - **Type of request:** Schedule change
+[NOT JSON] Key information: - **Issue:** The shower on the first floor is cold. - **Urgency:** Low. The sender says there's no hurry.

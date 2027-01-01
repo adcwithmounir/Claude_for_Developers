@@ -1,0 +1,2 @@
+<reply>We're sorry no coach showed up for your Monday boxing class. You'll receive one free class as our apology, but we're unable to offer a refund.</reply>
+<note>Coach absent Monday; offer free class, no refund.</note>

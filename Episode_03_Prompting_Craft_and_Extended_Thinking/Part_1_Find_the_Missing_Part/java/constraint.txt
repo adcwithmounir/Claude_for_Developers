@@ -1,0 +1,4 @@
+--- constraint
+[ok] {"category": "PAYMENT", "urgency": "HIGH", "summary": "Customer was charged twice in May and wants it fixed today."}
+[ok] {"category": "BOOKING", "urgency": "LOW", "summary": "Customer requests moving yoga class from Monday to Friday."}
+[ok] {"category": "BUILDING", "urgency": "LOW", "summary": "First-floor shower is cold; no hurry."}

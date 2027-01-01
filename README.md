@@ -12,7 +12,7 @@ Code of the hands-on video course **Claude for Developers**, by **ADC with Mouni
 |:-:|---|---|:-:|:-:|
 | 1 | [**How LLMs Behave, Models & Reasoning**](./Episode_01_How_LLMs_Behave_Models_and_Reasoning) | Tokens, context window, sampling, testing, model choice, reasoning effort | ✅ | 🔜 |
 | 2 | [**Prompting Modes & Technical Substrate: First API Call in Java and Python**](./Episode_02_Prompting_Modes_and_Technical_Substrate) | Zero-shot, one-shot and multi-shot prompts; examples or a larger model; the first API call, with REST and with the library; streaming, async calls, batches | ✅ | 🔜 |
-| 3 | [**Prompting Craft & Extended Thinking**](./Episode_03_Prompting_Craft_and_Extended_Thinking) | Write a clear prompt, fix a prompt that fails, and keep it fixed | 🔜 | 🔜 |
+| 3 | [**Prompting Craft & Extended Thinking**](./Episode_03_Prompting_Craft_and_Extended_Thinking) | Repair a prompt that fails, system prompt, tags, versions and tests, extended thinking, thinking blocks | ✅ | 🔜 |
 | 4 | [**Tool Use and Schema Design**](./Episode_04_Tool_Use_and_Schema_Design) | Give tools to Claude, describe them well, return useful results and errors, ask for approval | 🔜 | 🔜 |
 | 5 | [**Structured Output, Grounding & Citations**](./Episode_05_Structured_Output_Grounding_and_Citations) | Answers in a strict format, answers based on your documents, cited sources, and "not found" when the answer isn't there | 🔜 | 🔜 |
 | 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | 🔜 | 🔜 |
