@@ -2,7 +2,7 @@
 
 [All the episodes](../README.md) · [Episode 2 →](../Episode_02_Prompting_Modes_and_Technical_Substrate)
 
-**Status:** 🚧 In progress. The code of the six parts is here. The video is coming soon.
+**Code:** ✅ Available, all six parts, in Java and in Python · **Video:** 🔜 Coming soon
 
 Ask Claude the same question twice, and the answer can change. In this episode, we see why, and what it means for your code. After each idea, we do a lab, first in Java, and then in Python.
 

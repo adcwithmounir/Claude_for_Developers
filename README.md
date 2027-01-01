@@ -8,30 +8,30 @@ Code of the hands-on video course **Claude for Developers**, by **ADC with Mouni
 
 ## Episodes
 
-| # | Episode | What you'll learn | Status |
-|:-:|---|---|:-:|
-| 1 | [**How LLMs Behave, Models & Reasoning**](./Episode_01_How_LLMs_Behave_Models_and_Reasoning) | Tokens, context window, sampling, testing, model choice, reasoning effort | 🚧 |
-| 2 | [**Prompting Modes & Technical Substrate: First API Call in Java and Python**](./Episode_02_Prompting_Modes_and_Technical_Substrate) | Zero-shot, one-shot and multi-shot prompts; examples or a larger model; the first API call, with REST and with the library; streaming, async calls, batches | 🚧 |
-| 3 | [**Prompting Craft & Extended Thinking**](./Episode_03_Prompting_Craft_and_Extended_Thinking) | Write a clear prompt, fix a prompt that fails, and keep it fixed | 🔜 |
-| 4 | [**Tool Use and Schema Design**](./Episode_04_Tool_Use_and_Schema_Design) | Give tools to Claude, describe them well, return useful results and errors, ask for approval | 🔜 |
-| 5 | [**Structured Output, Grounding & Citations**](./Episode_05_Structured_Output_Grounding_and_Citations) | Answers in a strict format, answers based on your documents, cited sources, and "not found" when the answer isn't there | 🔜 |
-| 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | 🔜 |
-| 7 | [**Context Engineering: Managing Long Conversations**](./Episode_07_Context_Engineering) | Keep a long conversation under control: compaction, old tool results, fresh sessions | 🔜 |
-| 8 | [**Agent Construction: Build Your First Agent**](./Episode_08_Agent_Construction) | Workflow or agent? The agent loop, and where to run it | 🔜 |
-| 9 | [**Agent Memory**](./Episode_09_Agent_Memory) | What an agent remembers between sessions, and how to read a trace to find a problem | 🔜 |
-| 10 | [**Claude Agent SDK: Agents, Subagents & Hooks**](./Episode_10_Claude_Agent_SDK) | Define agents and subagents, and use hooks to control their actions | 🔜 |
-| 11 | [**Multimodal and Batch Ingestion: Images, PDFs, Batches**](./Episode_11_Multimodal_and_Batch_Ingestion) | Send images and PDFs, use the Files API, process many requests in a batch | 🔜 |
-| 12 | [**Permission Modes, Human Gates & Project Context**](./Episode_12_Permission_Modes_Human_Gates_and_Project_Context) | Claude Code: permissions, approvals, sessions, settings, project instructions | 🔜 |
-| 13 | [**Packaging Workflows: Skills, Hooks, Plugins**](./Episode_13_Packaging_Workflows) | Claude Code: rules, skills, hooks, subagents, plugins | 🔜 |
-| 14 | [**MCP Servers & Enterprise Integration**](./Episode_14_MCP_Servers_and_Enterprise_Integration) | Build an MCP server; choose between a tool, a skill and MCP | 🔜 |
-| 15 | [**Evals & Judges**](./Episode_15_Evals_and_Judges) | Measure the quality of the answers: a reference dataset, and a judge you can trust | 🔜 |
-| 16 | [**Testing, Tracing & Failure Handling**](./Episode_16_Testing_Tracing_and_Failure_Handling) | Test, follow a request, handle errors, retries and fallbacks | 🔜 |
-| 17 | [**Cost & Orchestration**](./Episode_17_Cost_and_Orchestration) | Prompt caching, token budgets, several calls working together | 🔜 |
-| 18 | [**Security & Trust Boundaries**](./Episode_18_Security_and_Trust_Boundaries) | Prompt injection, least privilege, protection of your credentials | 🔜 |
-| 19 | [**Packaging for Reuse, Contributing Back & Lifecycle**](./Episode_19_Packaging_for_Reuse_Contributing_Back_and_Lifecycle) | Reuse and share your work, and keep versions of your prompts | 🔜 |
-| 20 | [**Deployment, Versioning & Comparing Platforms**](./Episode_20_Deployment_Versioning_and_Comparing_Platforms) | Deploy, fix the version of a model, check a new model before you use it, compare the platforms | 🔜 |
+| # | Episode | What you'll learn | Code | Video |
+|:-:|---|---|:-:|:-:|
+| 1 | [**How LLMs Behave, Models & Reasoning**](./Episode_01_How_LLMs_Behave_Models_and_Reasoning) | Tokens, context window, sampling, testing, model choice, reasoning effort | ✅ | 🔜 |
+| 2 | [**Prompting Modes & Technical Substrate: First API Call in Java and Python**](./Episode_02_Prompting_Modes_and_Technical_Substrate) | Zero-shot, one-shot and multi-shot prompts; examples or a larger model; the first API call, with REST and with the library; streaming, async calls, batches | ✅ | 🔜 |
+| 3 | [**Prompting Craft & Extended Thinking**](./Episode_03_Prompting_Craft_and_Extended_Thinking) | Write a clear prompt, fix a prompt that fails, and keep it fixed | 🔜 | 🔜 |
+| 4 | [**Tool Use and Schema Design**](./Episode_04_Tool_Use_and_Schema_Design) | Give tools to Claude, describe them well, return useful results and errors, ask for approval | 🔜 | 🔜 |
+| 5 | [**Structured Output, Grounding & Citations**](./Episode_05_Structured_Output_Grounding_and_Citations) | Answers in a strict format, answers based on your documents, cited sources, and "not found" when the answer isn't there | 🔜 | 🔜 |
+| 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | 🔜 | 🔜 |
+| 7 | [**Context Engineering: Managing Long Conversations**](./Episode_07_Context_Engineering) | Keep a long conversation under control: compaction, old tool results, fresh sessions | 🔜 | 🔜 |
+| 8 | [**Agent Construction: Build Your First Agent**](./Episode_08_Agent_Construction) | Workflow or agent? The agent loop, and where to run it | 🔜 | 🔜 |
+| 9 | [**Agent Memory**](./Episode_09_Agent_Memory) | What an agent remembers between sessions, and how to read a trace to find a problem | 🔜 | 🔜 |
+| 10 | [**Claude Agent SDK: Agents, Subagents & Hooks**](./Episode_10_Claude_Agent_SDK) | Define agents and subagents, and use hooks to control their actions | 🔜 | 🔜 |
+| 11 | [**Multimodal and Batch Ingestion: Images, PDFs, Batches**](./Episode_11_Multimodal_and_Batch_Ingestion) | Send images and PDFs, use the Files API, process many requests in a batch | 🔜 | 🔜 |
+| 12 | [**Permission Modes, Human Gates & Project Context**](./Episode_12_Permission_Modes_Human_Gates_and_Project_Context) | Claude Code: permissions, approvals, sessions, settings, project instructions | 🔜 | 🔜 |
+| 13 | [**Packaging Workflows: Skills, Hooks, Plugins**](./Episode_13_Packaging_Workflows) | Claude Code: rules, skills, hooks, subagents, plugins | 🔜 | 🔜 |
+| 14 | [**MCP Servers & Enterprise Integration**](./Episode_14_MCP_Servers_and_Enterprise_Integration) | Build an MCP server; choose between a tool, a skill and MCP | 🔜 | 🔜 |
+| 15 | [**Evals & Judges**](./Episode_15_Evals_and_Judges) | Measure the quality of the answers: a reference dataset, and a judge you can trust | 🔜 | 🔜 |
+| 16 | [**Testing, Tracing & Failure Handling**](./Episode_16_Testing_Tracing_and_Failure_Handling) | Test, follow a request, handle errors, retries and fallbacks | 🔜 | 🔜 |
+| 17 | [**Cost & Orchestration**](./Episode_17_Cost_and_Orchestration) | Prompt caching, token budgets, several calls working together | 🔜 | 🔜 |
+| 18 | [**Security & Trust Boundaries**](./Episode_18_Security_and_Trust_Boundaries) | Prompt injection, least privilege, protection of your credentials | 🔜 | 🔜 |
+| 19 | [**Packaging for Reuse, Contributing Back & Lifecycle**](./Episode_19_Packaging_for_Reuse_Contributing_Back_and_Lifecycle) | Reuse and share your work, and keep versions of your prompts | 🔜 | 🔜 |
+| 20 | [**Deployment, Versioning & Comparing Platforms**](./Episode_20_Deployment_Versioning_and_Comparing_Platforms) | Deploy, fix the version of a model, check a new model before you use it, compare the platforms | 🔜 | 🔜 |
 
-> ✅ Available · 🚧 In progress · 🔜 Coming soon
+> ✅ Available · 🔜 Coming soon
 
 Open the folder of an episode to see its parts and its labs. The list can change a little: Claude and its tools move fast.
 

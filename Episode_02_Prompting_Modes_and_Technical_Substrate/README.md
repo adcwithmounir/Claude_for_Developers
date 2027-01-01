@@ -2,7 +2,7 @@
 
 [← Episode 1](../Episode_01_How_LLMs_Behave_Models_and_Reasoning) · [All the episodes](../README.md) · [Episode 3 →](../Episode_03_Prompting_Craft_and_Extended_Thinking)
 
-**Status:** 🚧 In progress. The code of the six parts is here. The video is coming soon.
+**Code:** ✅ Available, all six parts, in Java and in Python · **Video:** 🔜 Coming soon
 
 How do you get exactly the format that you want from Claude, and what happens behind the call? After each idea, we do a lab, first in Java, and then in Python.
 
