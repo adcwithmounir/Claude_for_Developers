@@ -1,0 +1,7 @@
+--- vague
+WRONG Is there a yoga class tonight? -> get_data + get_info
+WRONG Who teaches boxing on Friday? -> get_data + get_info
+WRONG What do I need to bring to a dance class? -> no tool
+WRONG How long is a yoga class? -> get_info + get_data
+WRONG How much is a card for ten classes? -> get_info + get_data
+0 of 5

@@ -1,0 +1,7 @@
+--- descriptions
+ok    Is there a yoga class tonight? -> get_timetable
+ok    Who teaches boxing on Friday? -> get_timetable
+ok    What do I need to bring to a dance class? -> get_catalog
+ok    How long is a yoga class? -> get_catalog
+ok    How much is a card for ten classes? -> no tool
+5 of 5

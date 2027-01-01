@@ -1,0 +1,4 @@
+--- exact
+[UNKNOWN COACH] {"date":"2027-01-08","places":2,"coach":"","class":"YOGA"}
+[UNKNOWN COACH] {"date":"2027-01-05","places":1,"coach":"Any","class":"BOXING"}
+[ok] {"date":"2027-01-07","places":1,"coach":"Tom","class":"DANCE"}

@@ -1,0 +1,4 @@
+--- together
+request 1: get_places(yoga) get_places(boxing) get_places(dance)
+request 2: Tonight there are 2 free places in yoga, 0 in boxing, and 6 in dance.
+input: 1305 tokens

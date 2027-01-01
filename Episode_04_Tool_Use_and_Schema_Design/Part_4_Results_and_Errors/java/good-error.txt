@@ -1,0 +1,5 @@
+--- good-error
+tool: sunday -> Closed on Sunday. Ask for another day, monday to saturday.
+tool: saturday -> yoga, 15:00, 6 free places; boxing, 16:00, 0 free places; dance, 17:00, 4 free places; pilates, 18:00, 0 free places; cy
+claude: The gym is closed on Sunday, so I checked Saturday instead. Saturday's classes with free places are yoga at 15:00 (6 places), dance at 17:00 (4 places), and cycling at 19:00 (2 places).
+input: 1832 tokens

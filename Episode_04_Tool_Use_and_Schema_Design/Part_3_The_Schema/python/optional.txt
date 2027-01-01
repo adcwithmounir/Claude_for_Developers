@@ -1,0 +1,4 @@
+--- optional
+[ok] {"class": "YOGA", "date": "2027-01-08", "places": 2}
+[ok] {"class": "BOXING", "date": "2027-01-05", "places": 1}
+[ok] {"class": "DANCE", "date": "2027-01-07", "places": 1, "coach": "Tom"}

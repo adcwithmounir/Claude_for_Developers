@@ -1,0 +1,4 @@
+--- loose
+[WRONG CLASS] {"class": "Yoga", "date": "2027-01-08", "places": "2", "coach": "Any available"}
+[WRONG CLASS] {"class": "Boxing", "date": "2027-01-05", "places": "1", "coach": "Any available"}
+[WRONG CLASS] {"class": "Dance", "date": "2027-01-07", "places": "1", "coach": "Tom"}

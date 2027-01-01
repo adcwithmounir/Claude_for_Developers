@@ -1,0 +1,3 @@
+--- nobody
+tool: get_payments {'customer': 'sara'} -> payment P-85: 85 euros, card for 10 classes, 4 classes already used
+claude: I found one payment for you: P-85, 85 euros for a 10-class card, with 4 classes already used. Refunds are final, so should I refund the full 85 euros, or only the 51 euros for the 6 unused classes?

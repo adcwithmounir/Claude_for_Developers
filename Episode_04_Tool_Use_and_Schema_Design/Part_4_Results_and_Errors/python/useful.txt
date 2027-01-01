@@ -1,0 +1,4 @@
+--- useful
+tool: friday -> yoga, 15:00, 6 free places; boxing, 16:00, 0 free places; dance, 17:00, 4 free places; pilates, 18:00, 0 free places; cy
+claude: Friday classes with free places are yoga at 15:00 (6 spots), dance at 17:00 (4 spots), and cycling at 19:00 (2 spots). Boxing, pilates, and stretching are full.
+input: 978 tokens

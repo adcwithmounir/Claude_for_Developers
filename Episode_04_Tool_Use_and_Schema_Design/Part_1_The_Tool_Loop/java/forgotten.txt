@@ -1,0 +1,1 @@
+error 400 messages.2: `tool_use` ids were found without `tool_result` blocks immediately after: toolu_01FkMNxniV3sZUaRFdPw6TMB. Each `tool_use` block must have a corresponding `tool_result` block in the next message. (request_id: req_011Cic9PdH2QGoEmeVZLa7bP, path: /v1/messages, type: invalid_request_error)

@@ -1,0 +1,5 @@
+--- then-book
+request 1: get_places(yoga), get_places(boxing), get_places(dance)
+request 2: book_class(dance)
+request 3: I booked a place in tonight's dance class, which had the most free places (6), under booking number B-57.
+input: 2141 tokens

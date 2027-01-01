@@ -1,0 +1,7 @@
+--- names
+WRONG Is there a yoga class tonight? -> get_timetable + get_catalog
+ok    Who teaches boxing on Friday? -> get_timetable
+WRONG What do I need to bring to a dance class? -> no tool
+WRONG How long is a yoga class? -> get_catalog + get_timetable
+WRONG How much is a card for ten classes? -> get_catalog
+1 of 5

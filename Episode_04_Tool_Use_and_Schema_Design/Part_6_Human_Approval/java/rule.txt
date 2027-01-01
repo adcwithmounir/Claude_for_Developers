@@ -1,0 +1,5 @@
+--- rule
+tool: get_payments {customer=tom} -> payment P-11: 11 euros, one class. payment P-12: 11 euros, same class, same minute
+RULE: 11 euros, no approval needed
+tool: refund {payment=P-12, euros=11} -> done, the money is on its way
+claude: Hi Tom, I found two identical 11-euro payments for the same class, and I've refunded one of them (P-12). The money is on its way back to you.

@@ -1,0 +1,7 @@
+--- bad-error
+tool: sunday -> error 500
+tool: saturday -> error 500
+tool: sunday -> error 500
+tool: saturday -> error 500
+claude: I couldn't get the class schedule for Sunday or Saturday because the gym's system returned an error both times I tried. Please try again in a few minutes, or check with the gym directly.
+input: 1996 tokens

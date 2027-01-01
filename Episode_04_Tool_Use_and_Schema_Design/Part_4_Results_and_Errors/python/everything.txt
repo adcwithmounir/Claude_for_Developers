@@ -1,0 +1,4 @@
+--- everything
+tool: friday -> [{"class_uuid": "8f14e45f-ceea-467f-a8d1-000000000000", "room_uuid": "c9f0f895-fb98-4b91-99f4-000000000000", "created_at
+claude: On Friday, yoga at 15:00 (6 free), dance at 17:00 (4 free), and cycling at 19:00 (2 free) still have places. Boxing at 16:00, pilates at 18:00, and stretching at 20:00 are full.
+input: 1802 tokens
