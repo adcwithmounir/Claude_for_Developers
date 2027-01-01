@@ -1,0 +1,4 @@
+report: 776 input tokens
+Cold or no hot water: "The shower was cold again this morning."
+Slow or crashing app: "The app needs ten seconds for each page."
+Music too loud: "The music is too loud in the cycling class."

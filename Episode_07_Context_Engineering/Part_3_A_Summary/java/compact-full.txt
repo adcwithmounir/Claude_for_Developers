@@ -1,0 +1,2 @@
+full: 1142 input tokens
+Boxing and cross training should be avoided because they involve jumps, which could strain your left knee.

@@ -1,0 +1,2 @@
+pruned: 1106 input tokens
+The first yoga on Friday is at 11:00. Also, my earlier "I read the five days" was wrong: only Friday's timetable came back, and Monday through Thursday returned an error instead of data. I can retry those days if you want them.

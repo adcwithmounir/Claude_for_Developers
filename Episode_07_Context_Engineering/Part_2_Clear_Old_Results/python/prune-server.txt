@@ -1,0 +1,3 @@
+server: 1434 input tokens
+cleared: 618 tokens
+Claude calls the tool: Monday

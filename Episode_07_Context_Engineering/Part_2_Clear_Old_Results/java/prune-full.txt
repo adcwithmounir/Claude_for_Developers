@@ -1,0 +1,2 @@
+full: 2387 input tokens
+The first yoga on Friday is at 11:00.

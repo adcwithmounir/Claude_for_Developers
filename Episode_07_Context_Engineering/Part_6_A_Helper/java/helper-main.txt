@@ -1,0 +1,2 @@
+main: 126 input tokens
+Fix the missing hot water first, since it affects everyone's basic needs and may be a safety or hygiene issue.

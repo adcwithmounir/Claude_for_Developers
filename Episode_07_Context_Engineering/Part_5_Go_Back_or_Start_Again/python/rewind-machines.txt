@@ -1,0 +1,4 @@
+machines: 37 input tokens
+1. Leg press: Sit on the machine, lower the platform until your knees reach about 90 degrees, then press back up without locking your knees.
+2. Leg extension: Sit with the pad on your lower shins, extend your legs until they're straight, then slowly lower them back down.
+3. Seated leg curl: Lie or sit on the machine, curl the pad toward your glutes by bending your knees, then return it slowly.

@@ -1,0 +1,7 @@
+Q: Which classes did I book? Give the day and the hour.
+A: You booked two classes:
+
+- **Yoga:** Tuesdays at 18:00 with Lea, in room 2
+- **Pilates:** Thursdays at 19:00 with Omar, in room 1
+
+Yoga on Friday at 11:00 and pilates on Monday at 19:00 were offered but not booked.

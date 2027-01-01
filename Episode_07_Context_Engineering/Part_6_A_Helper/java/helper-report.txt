@@ -1,0 +1,4 @@
+report: 776 input tokens
+Cold or missing hot water in the showers: "Zoe: No hot water on Sunday evening."
+The app is slow or crashes: "Karim: I lost my place, because the app stopped."
+Music is too loud, especially in classes: "Theo: The music is too loud in the cycling class."

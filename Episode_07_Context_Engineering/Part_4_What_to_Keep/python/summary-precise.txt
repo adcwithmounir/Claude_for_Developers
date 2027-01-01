@@ -1,0 +1,4 @@
+Q: Which classes did I book? Give the day and the hour.
+A: According to our earlier conversation, the only class listed as booked is **yoga every Tuesday at 18:00** with Lea in room 2. Free cancellation is available until four hours before class.
+
+The **Thursday 19:00 pilates** with Omar in room 1 was requested, but the app refused it because the card covered only one class. The ten-class card was reported as the fix, but no system action was actually taken in our conversation, so neither booking is confirmed. Please check both bookings and the card in the system before Sara relies on them.
