@@ -1,0 +1,1 @@
+long | wait: 5.3 s | stream: first 0.4 s, end 4.2 s

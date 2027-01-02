@@ -15,7 +15,7 @@ Code of the hands-on video course **Claude for Developers**, by **ADC with Mouni
 | 3 | [**Prompting Craft & Extended Thinking**](./Episode_03_Prompting_Craft_and_Extended_Thinking) | Repair a prompt that fails, system prompt, tags, versions and tests, extended thinking, thinking blocks | ✅ | 🔜 |
 | 4 | [**Tool Use and Schema Design**](./Episode_04_Tool_Use_and_Schema_Design) | Give tools to Claude, describe them well, return useful results and errors, ask for approval | ✅ | 🔜 |
 | 5 | [**Structured Output, Grounding & Citations**](./Episode_05_Structured_Output_Grounding_and_Citations) | Answers in a strict format, answers based on your documents, cited sources, and "not found" when the answer isn't there | ✅ | 🔜 |
-| 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | 🔜 | 🔜 |
+| 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | ✅ | 🔜 |
 | 7 | [**Context Engineering: Managing Long Conversations**](./Episode_07_Context_Engineering) | Keep a long conversation under control: compaction, old tool results, fresh sessions | 🔜 | 🔜 |
 | 8 | [**Agent Construction: Build Your First Agent**](./Episode_08_Agent_Construction) | Workflow or agent? The agent loop, and where to run it | 🔜 | 🔜 |
 | 9 | [**Agent Memory**](./Episode_09_Agent_Memory) | What an agent remembers between sessions, and how to read a trace to find a problem | 🔜 | 🔜 |

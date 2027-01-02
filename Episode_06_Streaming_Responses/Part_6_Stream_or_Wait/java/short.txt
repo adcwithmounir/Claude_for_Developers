@@ -1,0 +1,1 @@
+short | wait: 1.4 s | stream: first 1.0 s, end 1.0 s

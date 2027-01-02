@@ -1,0 +1,27 @@
+{"message":{"id":"msg_011CicXd79FTypLm8HjadnqQ","container":null,"content":[],"diagnostics":null,"model":"claude-haiku-5-5","role":"assistant","stop_details":null,"stop_reason":null,"stop_sequence":null,"type":"message","usage":{"cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"inference_geo":"global","input_tokens":35,"output_tokens":2,"service_tier":"standard","speed":"standard"}},"type":"message_start"}
+{"content_block":{"text":"","type":"text"},"index":0,"type":"content_block_start"}
+{"delta":{"text":"Start","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" with yoga if","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" you want to build flexibility","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":", cal","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"m","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":", and body","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" awareness at","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" a g","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"entle pace with","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" low","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" inj","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ury risk. Choose bo","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"xing if you want a","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" high-energy work","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"out that","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" builds cardio,","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" strength, and confidence,","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" as long as you're com","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"fortable with int","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ense,","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" hands","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"-on training.","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"index":0,"type":"content_block_stop"}
+{"delta":{"container":null,"stop_details":null,"stop_reason":"end_turn","stop_sequence":null},"type":"message_delta","usage":{"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"input_tokens":35,"output_tokens":90,"output_tokens_details":{"thinking_tokens":0}}}
+{"type":"message_stop"}

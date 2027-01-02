@@ -1,0 +1,30 @@
+{"message":{"id":"msg_011CicXiJ7CZxnSLVufSDJce","container":null,"content":[],"diagnostics":null,"model":"claude-haiku-5-5","role":"assistant","stop_details":null,"stop_reason":null,"stop_sequence":null,"type":"message","usage":{"cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"inference_geo":"global","input_tokens":35,"output_tokens":8,"service_tier":"standard","speed":"standard"}},"type":"message_start"}
+{"content_block":{"text":"","type":"text"},"index":0,"type":"content_block_start"}
+{"delta":{"text":"Yoga is a great star","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ting point if you want to build fl","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"exibility, bal","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ance, and a calm","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":", low","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"-impact hab","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"it at your","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" own pace. Boxing","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" is better","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" if you want a","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" high-energy work","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"out that builds cardio,","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" strength, and conf","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"idence, but","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" it","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"'s w","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ise","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" to start","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" with a","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" beginner class","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" and","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" good","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":" inst","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ru","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"delta":{"text":"ction.","type":"text_delta"},"index":0,"type":"content_block_delta"}
+{"index":0,"type":"content_block_stop"}
+{"delta":{"container":null,"stop_details":null,"stop_reason":"end_turn","stop_sequence":null},"type":"message_delta","usage":{"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"input_tokens":35,"output_tokens":92,"output_tokens_details":{"thinking_tokens":0}}}
+{"type":"message_stop"}
