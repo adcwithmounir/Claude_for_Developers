@@ -1,0 +1,48 @@
+{
+  "id": "msg_011CidFNd2ZuptyLxzRcpjBD",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS1QcKEAgkGAI4AUIIdGhpbmtpbmcSDKG+3hK7d7XKccxmARoMnIf2LlahvxtQ/CXSIjBdYGby7lRsVrcFh8wLsLFIyk/Pt7S3wi98ZwUqPHck4hc1x8bnFcusdNVr0a75GjYq8gbgh4QY1hHkAZu+PKvHzyszy6CJRBq15vXwAx4BQ2CbBWkGd4T4qBuQiRNB2SQPqRXmjLlIXBxrx01n/lG9SCMiw6GWz4Q1mIXQbk/f9fJlCMsiB6TTdRHTak4mN9s5G4gAlvWDOYaWdxjcXSEoQ4ucH28Ep1f+NsLFq4cVGLJzkmT3dMR6Yd7UKcfUdfihrGr7rSs8dDI6ivO/vwsI4iGuX+BlQ2KB78YfpNjQp6JCKcOgrwOhsdzx/uaFS9Aa5x9pzwR3vibGhBknxA+dkFLCob99qeesmaDCJM4VdLWPzutupWAUYXmigz+yBfL63FHfpmdk163Kb1oA7q6KW+uggaiFcJeRXwOdZ3QMHnN2gTV6ochhHig/KdPP9ppS/vteJpFwWI7oI0uQDekRm3ZSrJMflSiMk9OfAkdH0/GhP+/tQpqrsEhyMKdYnVpPwC/yEk/Tn2ho/s+lI8Vz8RwCtm9OGBndAjs6YzuHWzE4K+hHcya3xlJRBKU/m4j9etHcwS47uJ2dh5kTwyYZ5KTVQNP3kqgc6eWL9i2Yg3cgW0iaZysWYwHImAApOu8vWylyRQA/nYUzgEX3I6v6y6uL1OOIeAgvDxrsUuUd5WQbzOQCjkMAgUk8M32KuMFyyXA0tcF15I4sBGTQQJm7afmid8CoAUd/b0Vk6t6+35STCY8xhv68xkkHG5ROLPgobbm36eMpHw1zR9Nao9yY5nzB3xi+oqr0V7cm7hGNSwft+c0itAZegbjji4VptM5kYayg/GDBnwE+aBeLMzI8IM0pJaNeOC0GSOHlpiRtG22+rohgeXHJXR9Nhjwb62oTOcb74+/uZAl7fRd8yzkBRlacJGZH8+22/+Df6bkjYMWB/foRB9fWKTapC7jCLjEAZr2uqyz9jEJiACEc7wLhZQcXx/qvrdLh1esRblh5SdxtXXUYv+Ld2Uo91MRWcMRbkXkli+ajxAhOgLiSG9V4Njcs06m4mOgCs9O1BMv2UhlHST9/29WfY11Fqq+6uR4ldlIwB0AoCBBJ7MyB9YMuSeZeQiLwR8moOP6XQvhxy0oD7HnGmioiZpV/XuuJMs63m+Fm8f5rZIwvyuAs3V95m3W+dN6I3Ll6FoLfaXVH1D04Lwql+XE+tvEIog2qdaBAuUW6xoHLPV8zFsX6JIva8zpDWwgYAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "toolu_01WwG8KiUhqZKhikchKgVuuq",
+      "caller": {
+        "type": "direct"
+      },
+      "input": {
+        "command": "str_replace",
+        "path": "/memories/customer_sara.md",
+        "old_str": "- Left knee pain: avoid jumping exercises.",
+        "new_str": "- Left knee pain: reported resolved; she can jump again (previously avoided jumping exercises)."
+      },
+      "name": "memory",
+      "type": "tool_use"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 2012,
+    "output_tokens": 290,
+    "output_tokens_details": {
+      "thinking_tokens": 115
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

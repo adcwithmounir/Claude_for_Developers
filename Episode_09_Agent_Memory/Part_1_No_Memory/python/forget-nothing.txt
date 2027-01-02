@@ -1,0 +1,2 @@
+nothing: 40 input tokens
+Hi Sara, I don't have access to your booking details, so I can't see which class you signed up for. Please check your confirmation email or the gym's booking page, or tell me the gym's name and I can help you find out whether they offer boxing.

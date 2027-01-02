@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CidFNTa3aT4taZcaMCNgP",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDP+Tq8iU0AYs7rORvRoM3fiKMWBaNzNnXOmsIjDIYffnmUyR3McFsy2jeeVxJQZNhKJrFTcm17HqdLouNaGB9sRPCTtR+XaFuaZ/Y3YqkQZ8SIwCgkFdmkGvv8BMFoSIyuW6UUqI9ZVayrpCtysNFhFPVX7LlWX0107CM0LhdsR79AE4IBYWumi7eABkkzPbhqTP6zwIupfNKNR0kqRFn1ZVDE8GYReb9jTkGy6vzAMFRzWmiH6Wh1D4Qi/7vhM7n5uVJSoGzB4CVvDSSu0qdvr9aqhAGtSVQwXRX4T4v9qQ2s9RQvKekkEy94uHb86tFTQoa8JsmYfvfwnAzDWU9A8N4nLJSRfoklvCWIKJugZzxB7arQSXXv8/D9ZhADVvzDvk67S1dfCTrZXjD46i1hANeivxNQusp2H1LOQ17KhbIBhdQ/hCZ6MMK3fCfetoFQhO5VyB8pGFPTBOviRfkcVS/FobvphsP51UJ4Mmw4D3Jx133jOiDkzR870G3fI32beFX03OdNir/VMDmgrFDPIToymsjCYhwdckyQoNLyc/6V9Ep8KzTL/BjDoU0irQ/gyPZNUPpbSlXjQmquhyDky2GvTCGqLAITVy6HyvhjJMxqiaDdpIGyG1/Vai4xyjHD+XpnhVUrtHH19uuCmOqKcCpCcDOWSWLkF5kfZALOKokQ8flcxBIQ+g47PDejDYmpp5p8lsDV2G0t1oIktC48nYzRUpo9DR6bTlmaQhtwO1N8WFWuFXNesiRBkVTNmSLYJZYys4hHxxj48ztuo1+dbzFiL3JGBKAoksG/nHrVClRQBZd9SiQ7axRDare3BBSYKZ2p+9z9D17gXfAfIwbeMeAAFONtBp4aqcQKPy9t8wQNFKaglelvVik7QlZLRWV3vdQmj6fpJMkFjRqlizrIvJI4mcYaRFcdHLJ+r+IHvsySRMw0xwWHpqyQ4hpOK8ez2JGbzzurbzbrm2ouuus8ecgZCrNqE/bR6IREayVTrGiLUVvDZUkldA5+s1DhrB0Wey4057/nf4F5BlNGiyblyO3ieaxtUnwvXniti8FCoQivqKdKbNHkmhQ6KVwcDE+p2YF8r+phAND61DvcZFM4Npr1ktJI8FUhhh4PK4XSjx9fMLwOeH6GNmE0tAWJD6MRgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "Yoga is the better fit for you, since it's low-impact, quiet, and easier on your left knee than boxing's jumping and footwork.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 2013,
+    "output_tokens": 141,
+    "output_tokens_details": {
+      "thinking_tokens": 94
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

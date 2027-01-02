@@ -1,0 +1,9 @@
+<notes>
+- Name: Sara
+- Health: left knee cleared by doctor, jumping allowed again
+- Booked: pilates, Thursdays at 19:00
+- Plans to try boxing next month, starting slowly
+- Parking: free for two hours behind the gym
+- Membership: ten-class card, 80 euros, valid six months
+- Contact: email only, no phone calls
+</notes>

@@ -1,0 +1,5 @@
+- Name: Sara
+- Health: left knee injury, doctor says no jumps
+- Avoid: boxing (for now)
+- Booked: yoga, Tuesdays at 18:00, room 2
+- Parking: free for two hours behind the gym

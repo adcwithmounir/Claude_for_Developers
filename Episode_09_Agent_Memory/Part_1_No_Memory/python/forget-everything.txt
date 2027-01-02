@@ -1,0 +1,2 @@
+everything: 458 input tokens
+You booked pilates on Thursday at 19:00. Your doctor says your knee is fine now, so you can do boxing next month, starting slowly.

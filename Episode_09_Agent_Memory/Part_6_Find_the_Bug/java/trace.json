@@ -1,0 +1,23 @@
+{
+  "tool": {
+    "name": "get_customer",
+    "description": "Gets data"
+  },
+  "memory": {
+    "visits_loaded": 60,
+    "memory_tokens": 41200,
+    "request_tokens": 45300
+  },
+  "turns": [
+    {
+      "stop_reason": "tool_use",
+      "received": ["thinking", "tool_use"],
+      "sent_back": ["tool_use"]
+    },
+    {
+      "stop_reason": null,
+      "received": ["text"],
+      "sent_back": ["text"]
+    }
+  ]
+}

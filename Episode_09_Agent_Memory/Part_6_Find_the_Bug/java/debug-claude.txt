@@ -1,0 +1,4 @@
+Tool description is vague. Fix: say what the tool does, its inputs, and what it returns.
+Memory is too big, 45,300 request tokens. Fix: keep fewer visits, or summarize old ones.
+Thinking block is dropped on turn 1. Fix: send the thinking block back with the tool_use.
+Tool result is never sent back. Fix: send a tool_result with the matching tool_use id.

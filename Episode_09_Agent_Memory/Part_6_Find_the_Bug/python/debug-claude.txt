@@ -1,0 +1,4 @@
+1. Tool description is just "Gets data", so the model can't tell when to use it. Fix: describe what the tool returns and what inputs it needs.
+2. Memory is too big: 60 visits make a 45,300-token request. Fix: load fewer visits, or summarize old ones.
+3. The thinking block is dropped on the tool_use turn. Fix: send the thinking block back with the tool_use block, unchanged.
+4. No tool_result is sent after tool_use, so the next turn has no answer to the tool call. Fix: send a user message with a tool_result that matches the tool_use id.
