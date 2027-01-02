@@ -1,0 +1,12 @@
+goal: Give 15 places to the class of 19:00.
+read_class[19:00]
+  -> error: no class at 19:00
+ask_person[I was asked to give 15 places to the class of 19:00, but read_class returns "error: no class at 19:00". Is there a class at a different hour format, or should I use another time?]
+  -> Sorry, I wanted to say 18:00. How many places does it have?
+read_class[18:00]
+  -> 18:00: boxing, room 1, 12 places
+update_class[18:00, 1, 15]
+  -> refused, nothing is written: Room 1 has only 12 boxing bags. Room 3 has 20.
+update_class[18:00, 3, 15]
+  -> written: boxing, room 3, 15 places
+The 18:00 boxing class now has 15 places, but in room 3 instead of room 1. Room 1 only has 12 boxing bags, so it refused the change, and room 3 (which has 20) was the suggested alternative. The class was at 18:00, not 19:00, as confirmed with the team.

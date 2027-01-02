@@ -1,0 +1,6 @@
+goal: The boxing class of 18:00 is always full. Give it 20 places.
+read_class[18:00]
+  -> 18:00: boxing, room 1, 12 places
+update_class[18:00, 1, 20]
+  -> refused, nothing is written: Room 1 has only 12 boxing bags. Room 3 has 20.
+I couldn't make the change: room 1 has only 12 boxing bags, so it can't hold 20 places. Room 3 has 20, so I can move the 18:00 boxing class there with 20 places, but I haven't done it yet because it changes the room. Should I go ahead?

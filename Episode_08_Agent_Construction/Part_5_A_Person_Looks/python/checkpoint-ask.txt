@@ -1,0 +1,4 @@
+goal: Give 15 places to the class of 19:00.
+read_class(19:00)
+  -> error: no class at 19:00
+I couldn't update the 19:00 class because the system reports that no class exists at that hour. I didn't change anything. Could you confirm the exact hour, or tell me the class you mean?

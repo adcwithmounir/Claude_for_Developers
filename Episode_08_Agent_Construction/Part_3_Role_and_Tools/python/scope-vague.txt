@@ -1,0 +1,16 @@
+--- vague: Write a Python function that sorts a list of numbers.
+Here's a simple Python function that sorts a list of numbers:
+
+```python
+def sort_numbers(numbers):
+    """Return a new list with the numbers sorted in ascending order."""
+    return sorted(numbers)
+
+
+# Example usage
+if __name__ == "__main__":
+    nums = [5, 2, 9, 1, 7]
+    print(sort_numbers(nums))  # Output: [1, 2, 5, 7, 9]
+```
+
+This uses Python's built-in `sorted()` function, which returns a new sorted list and leaves the original unchanged. If you want to sort the list in place instead, you can use `numbers.sort()`.

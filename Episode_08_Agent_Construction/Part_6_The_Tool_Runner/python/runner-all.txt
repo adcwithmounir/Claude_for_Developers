@@ -1,0 +1,13 @@
+goal: Leo is sick today. Who can take his classes?
+get_classes {'coach': 'Leo'}
+find_coaches {'sport': 'boxing'}
+find_coaches {'sport': 'cycling'}
+Leo teaches boxing at 09:00 and cycling at 18:00. Mia, Sam and Nora can cover those sports, so I'll check their schedules for conflicts.
+get_classes {'coach': 'Mia'}
+get_classes {'coach': 'Sam'}
+get_classes {'coach': 'Nora'}
+Leo's two classes can be covered:
+
+- 09:00 boxing: Sam. He has no class at 09:00 (his only class is boxing at 12:00). Mia is busy then with yoga.
+- 18:00 cycling: Mia. She has no class at 18:00. Nora is teaching pilates then, so she can't take it.
+stop reason: end_turn

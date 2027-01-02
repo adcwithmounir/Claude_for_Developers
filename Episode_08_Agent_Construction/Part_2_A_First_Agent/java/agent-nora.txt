@@ -1,0 +1,7 @@
+goal: Nora wants to leave before 18:00. Is it possible?
+turn 1: get_classes(Nora)
+No, not as the schedule stands. Nora teaches one class, and it starts at 18:00:
+
+- 18:00 – Pilates (coach: Nora)
+
+She could leave before 18:00 only if someone else takes this class. I can look up which other coaches can teach pilates if you want to find a replacement.

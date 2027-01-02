@@ -1,0 +1,7 @@
+goal: Read all the messages. How many talk about the showers?
+turn 1: read_page {'page': 1}
+turn 2: read_page {'page': 2}
+turn 3: read_page {'page': 3}
+turn 4: read_page {'page': 4}
+turn 5: read_page {'page': 5}
+STOPPED, 5 turns, 3665 tokens in all

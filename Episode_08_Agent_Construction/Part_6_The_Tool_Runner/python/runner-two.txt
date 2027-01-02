@@ -1,0 +1,5 @@
+goal: Leo is sick today. Who can take his classes?
+get_classes {'coach': 'Leo'}
+find_coaches {'sport': 'boxing'}
+find_coaches {'sport': 'cycling'}
+stop reason: tool_use

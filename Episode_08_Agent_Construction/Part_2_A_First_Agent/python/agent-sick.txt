@@ -1,0 +1,15 @@
+goal: Leo is sick today. Who can take his classes?
+turn 1: get_classes(Leo)
+turn 2: find_coaches(boxing)
+turn 2: find_coaches(cycling)
+turn 3: get_classes(Mia)
+turn 3: get_classes(Sam)
+turn 3: get_classes(Nora)
+Leo's two classes are boxing at 09:00 and cycling at 18:00.
+
+Sam can take the 09:00 boxing class, since his only class is boxing at 12:00. Mia is teaching yoga at 09:00, so she can't take it.
+
+Mia can take the 18:00 cycling class, since her only class is yoga at 09:00. Nora is teaching pilates at 18:00, so she can't take it.
+
+- 09:00 boxing: Sam
+- 18:00 cycling: Mia

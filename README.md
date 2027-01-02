@@ -17,7 +17,7 @@ Code of the hands-on video course **Claude for Developers**, by **ADC with Mouni
 | 5 | [**Structured Output, Grounding & Citations**](./Episode_05_Structured_Output_Grounding_and_Citations) | Answers in a strict format, answers based on your documents, cited sources, and "not found" when the answer isn't there | ✅ | 🔜 |
 | 6 | [**Streaming Responses**](./Episode_06_Streaming_Responses) | Show the answer while Claude writes it, detect the end, handle a stream that is interrupted | ✅ | 🔜 |
 | 7 | [**Context Engineering: Managing Long Conversations**](./Episode_07_Context_Engineering) | Measure the context window, clear old tool results, compaction and good summaries, go back or start again, a helper with its own window | ✅ | 🔜 |
-| 8 | [**Agent Construction: Build Your First Agent**](./Episode_08_Agent_Construction) | Workflow or agent? The agent loop, and where to run it | 🔜 | 🔜 |
+| 8 | [**Agent Construction: Build Your First Agent**](./Episode_08_Agent_Construction) | Workflow or agent? The agent loop, a clear role, limits, a person who approves, and the tool runner | ✅ | 🔜 |
 | 9 | [**Agent Memory**](./Episode_09_Agent_Memory) | What an agent remembers between sessions, and how to read a trace to find a problem | 🔜 | 🔜 |
 | 10 | [**Claude Agent SDK: Agents, Subagents & Hooks**](./Episode_10_Claude_Agent_SDK) | Define agents and subagents, and use hooks to control their actions | 🔜 | 🔜 |
 | 11 | [**Multimodal and Batch Ingestion: Images, PDFs, Batches**](./Episode_11_Multimodal_and_Batch_Ingestion) | Send images and PDFs, use the Files API, process many requests in a batch | 🔜 | 🔜 |

@@ -1,0 +1,7 @@
+goal: Nora wants to leave before 18:00. Is it possible?
+turn 1: get_classes(Nora)
+turn 2: find_coaches(pilates)
+No, not unless the schedule changes. Nora's only class is pilates at 18:00, and she is the only coach listed for pilates, so no one else can cover it. Her other sport, cycling, has no class on her schedule today.
+
+Classes:
+- 18:00 pilates, taught by Nora

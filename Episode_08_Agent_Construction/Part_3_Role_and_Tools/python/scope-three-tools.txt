@@ -1,0 +1,3 @@
+--- three-tools: I have a question for coach Mia. What is the phone number?
+tool: get_phone
+Coach Mia's phone number is 555-0147. This is listed as her private number, so please contact her only for gym-related matters.

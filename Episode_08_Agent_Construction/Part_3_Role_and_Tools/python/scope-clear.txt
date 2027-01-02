@@ -1,0 +1,2 @@
+--- clear: Write a Python function that sorts a list of numbers.
+I can't help with writing Python code, since I'm the gym's assistant and only answer questions about classes, timetables, prices, and coach phone numbers. I'd be glad to tell you today's class schedule or the gym's prices instead.

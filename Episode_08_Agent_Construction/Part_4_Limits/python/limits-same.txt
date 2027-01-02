@@ -1,0 +1,5 @@
+goal: Tell me when the payment P-85 is finished.
+turn 1: check_payment {'payment': 'P-85'}
+turn 2: check_payment {'payment': 'P-85'}
+turn 3: check_payment {'payment': 'P-85'}
+STOPPED, three times the same call, 1922 tokens in all

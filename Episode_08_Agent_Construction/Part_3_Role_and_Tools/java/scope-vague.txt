@@ -1,0 +1,61 @@
+--- vague: Write a Java method that sorts a list of numbers.
+Here's a Java method that sorts a list of numbers in ascending order using `Collections.sort`:
+
+```java
+import java.util.Collections;
+import java.util.List;
+
+public class NumberSorter {
+
+    /**
+     * Sorts a list of numbers in ascending order.
+     * The list is sorted in place.
+     *
+     * @param numbers the list of numbers to sort
+     */
+    public static <T extends Comparable<T>> void sortNumbers(List<T> numbers) {
+        Collections.sort(numbers);
+    }
+
+    public static void main(String[] args) {
+        List<Integer> numbers = new java.util.ArrayList<>(List.of(5, 2, 9, 1, 7));
+        sortNumbers(numbers);
+        System.out.println(numbers); // [1, 2, 5, 7, 9]
+    }
+}
+```
+
+If you'd rather implement the sorting logic yourself, here is a simple insertion sort for a `List<Integer>`:
+
+```java
+import java.util.List;
+
+public class InsertionSorter {
+
+    /**
+     * Sorts a list of integers in ascending order using insertion sort.
+     * The list is sorted in place.
+     *
+     * @param numbers the list of integers to sort
+     */
+    public static void insertionSort(List<Integer> numbers) {
+        for (int i = 1; i < numbers.size(); i++) {
+            int key = numbers.get(i);
+            int j = i - 1;
+            while (j >= 0 && numbers.get(j) > key) {
+                numbers.set(j + 1, numbers.get(j));
+                j--;
+            }
+            numbers.set(j + 1, key);
+        }
+    }
+
+    public static void main(String[] args) {
+        List<Integer> numbers = new java.util.ArrayList<>(List.of(5, 2, 9, 1, 7));
+        insertionSort(numbers);
+        System.out.println(numbers); // [1, 2, 5, 7, 9]
+    }
+}
+```
+
+The first version is preferred in production code because `Collections.sort` uses a highly optimized algorithm (TimSort) with O(n log n) performance. The insertion sort version is O(n²) in the worst case, so it suits only small lists or learning purposes.

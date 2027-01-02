@@ -1,0 +1,12 @@
+goal: Leo is sick today. Who can take his classes?
+get_classes {coach=Leo}
+find_coaches {sport=boxing}
+find_coaches {sport=cycling}
+get_classes {coach=Mia}
+get_classes {coach=Sam}
+get_classes {coach=Nora}
+Leo's two classes can both be covered:
+
+- 09:00 boxing: Sam. He teaches boxing and has no class at 09:00 (his only class is boxing at 12:00). Mia also teaches boxing but has yoga at 09:00.
+- 18:00 cycling: Mia. She teaches cycling and has no class at 18:00 (her only class is yoga at 09:00). Nora also teaches cycling but has pilates at 18:00.
+stop reason: end_turn
